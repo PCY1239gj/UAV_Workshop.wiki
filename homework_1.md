@@ -1,9 +1,10 @@
 ## 1. What are some of the different names used to describe UAVs/UAS?
 ### UAV: Aircraft that flies without a pilot on board the aircraft.
-### UAS (Unmanned Aerial System) is a concept that includes unmanned aerial vehicles and equipment to operate them.
+### UAS: (Unmanned Aerial System) is a concept that includes unmanned aerial vehicles and equipment to operate them.
 
 ## 2. What are the different types and sizes of UAVs/UAS described in the lecture?
-### Sorry, I missed this part.
+### Types: Fixed Wing, VTOL(Vertical Take-off and Landing), Hybrid, Aerostat
+### Sizes: Large, Medium, Small, Micro
 
 ## 3. What are some of the key topics covered on the FAA drone certification test?
 ### To obtain the FAA drone certification, individuals must meet the following requirements: be at least 16 years old, meet the criteria set by the FAA, and renew the license every two years and other things(over 120+ concepts).
